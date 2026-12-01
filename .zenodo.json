@@ -1,0 +1,9 @@
+{
+  "title": "ESG and financial stability of pharmaceutical firms: data and code for a PRISMA-guided systematic review and meta-analysis",
+  "upload_type": "dataset",
+  "creators": [{"name": "Sreenivasulu, G.", "affiliation": "Mother Theressa College of Engineering and Technology, Peddapalli, Telangana, India"}],
+  "description": "Search log, extraction sheet for 49 included studies (with DOIs and direction codes), meta-analysis inputs, and Python scripts that reproduce Table 5, the random-effects meta-analysis and Figure 2 of the article.",
+  "license": "cc-by-4.0",
+  "keywords": ["ESG", "pharmaceutical", "financial stability", "systematic review", "meta-analysis", "PRISMA"],
+  "version": "1.0.0"
+}

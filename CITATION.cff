@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "ESG and financial stability of pharmaceutical firms: replication package"
+authors:
+  - family-names: Sreenivasulu
+    given-names: G.
+    affiliation: "Mother Theressa College of Engineering and Technology, Peddapalli, Telangana, India"
+version: 1.0.0
+date-released: 2026-11-21
+license: MIT
+repository-code: "https://github.com/<USERNAME>/esg-pharma-review"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords: [ESG, pharmaceutical industry, financial stability, systematic review, meta-analysis, PRISMA]
